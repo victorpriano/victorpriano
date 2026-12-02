@@ -18,7 +18,7 @@
 
 ###
 
-<p data-importer="text" align="left">- 🔭 Sou desenvolvedor de software há 5 anos, nesse período atuei na sustentação e no desenvolvimento de novas soluções para empresas do setor de trânsito, energia e água.<br>- 📚 Atualmente venho dedicando meus estudos a engenharia de software com IA. <br>- ⚡ No meu tempo livre gosto de praticar esportes, jogar video-game e descobrir coisas novas.</p>
+<p data-importer="text" align="left">- 🔭 Possuo graduação em Sistemas de Informação, sou desenvolvedor de software há 5 anos e nesse período atuei na sustentação e no desenvolvimento de novas soluções para empresas do setor de trânsito, energia e água.<br>- 📚 Atualmente venho dedicando meus estudos a engenharia de software com IA. <br>- ⚡ No meu tempo livre gosto de praticar esportes, jogar video-game e descobrir coisas novas.</p>
 
 ###
 
