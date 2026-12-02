@@ -51,7 +51,7 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=victorpriano&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=victorpriano&theme=dark&locale=pt_BR&mode=weekly" height="220" alt="streak graph"  />
 </div>
 
 ###
