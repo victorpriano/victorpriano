@@ -22,7 +22,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">🛠 Linguagens e ferramentas</h3>
+<h3 data-importer="text" align="left">🛠 Skills</h3>
 
 ###
 
@@ -46,7 +46,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">🔥   Status :</h3>
+<h3 data-importer="text" align="left">🔥   Estatísticas :</h3>
 
 ###
 
