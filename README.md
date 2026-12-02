@@ -4,27 +4,27 @@
 
 ###
 
+<a href="www.linkedin.com/in/victor-o-cipriano">
 <div data-importer="socials" align="center">
-  <a href="www.linkedin.com/in/victor-o-cipriano">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo">
-  </a>
 </div>
+</a>
 
 ###
 
-<h1 data-importer="text" align="center">hey there 👋</h1>
+<h1 data-importer="text" align="center">Olá! Seja bem-vindo! 👋</h1>
 
 ###
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+<h3 data-importer="text" align="left">👩‍💻  Sobre mim</h3>
 
 ###
 
-<p data-importer="text" align="left">- 🔭 I have been working in software development for 5 years.<br>- 📚 I am currently learning software development with AI.<br>- ⚡ In my free time I like watching play basketball and football, in addition to learning new things.</p>
+<p data-importer="text" align="left">- 🔭 Sou desenvolvedor de software há 5 anos, nesse período atuei na sustentação e no desenvolvimento de novas soluções para empresas do setor de trânsito, energia e água.<br>- 📚 Atualmente venho dedicando meus estudos a engenharia de software com IA. <br>- ⚡ No meu tempo livre gosto de praticar esportes, jogar video-game e descobrir coisas novas.</p>
 
 ###
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+<h3 data-importer="text" align="left">🛠 Linguagens e ferramentas</h3>
 
 ###
 
@@ -48,7 +48,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
+<h3 data-importer="text" align="left">🔥   Status :</h3>
 
 ###
 
